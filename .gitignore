@@ -33,3 +33,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# opennext / cloudflare adapter
+open-next.config.ts
+.dev.vars
+public/_headers
+.wrangler
