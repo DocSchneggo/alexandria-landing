@@ -84,9 +84,9 @@ const css = `
   .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; margin-top: 32px; border-radius: 8px; background: var(--ink); color: var(--on-ink); font: 500 16px/1 var(--sans); text-decoration: none; box-shadow: 0 1px 2px rgba(0,0,0,0.05); transition: background-color 120ms var(--ease), transform 120ms var(--ease); }
   .btn:hover { background: var(--ink-secondary); }
   .btn:active { transform: scale(0.97); }
-  .book { align-self: flex-end; width: 280px; flex: none; background: var(--card); border: 1px solid var(--hairline); border-radius: 12px 12px 0 0; border-bottom: 0; box-shadow: var(--shadow-float); transition: border-color 120ms var(--ease), background-color 120ms var(--ease); }
+  .book { align-self: flex-end; width: 280px; flex: none; background: var(--card); border: 1px solid var(--hairline); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-float); transition: border-color 120ms var(--ease), background-color 120ms var(--ease); }
   .book:hover { border-color: var(--ink-secondary); background: var(--hover); }
-  .cover { height: 160px; background: var(--surface); border-radius: 12px 12px 0 0; display: flex; align-items: center; justify-content: center; font: 500 40px/1 var(--mono); color: var(--ink-muted); }
+  .cover { height: 160px; background: var(--surface); border-radius: 12px 12px 0 0; overflow: hidden; display: flex; align-items: center; justify-content: center; font: 500 40px/1 var(--mono); color: var(--ink-muted); }
   .book-body { padding: 16px 16px 72px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
   .book-title { font-size: 18px; line-height: 1.2; font-weight: 600; }
   .book-author { font-size: 14px; line-height: 20px; color: var(--ink-secondary); }
